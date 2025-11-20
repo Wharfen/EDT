@@ -1,0 +1,19 @@
+[project]
+name = "edt"
+version = "2.0.0"
+description = "Encryption Decryption Tool - The most beautiful text encryption tool in the terminal."
+authors = [{name = "EDT Team"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "cryptography>=42.0.0",
+    "rich>=13.7.0",
+    "typer[all]>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ruff"]
+docs = ["mkdocs-material"]
+
+[project.scripts]
+edt = "modules.tui:app"

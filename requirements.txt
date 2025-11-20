@@ -1,0 +1,28 @@
+# EDT - Encryption Decryption Tool
+# Enhanced Requirements (FIXED: Removed unused dependencies)
+
+# Core cryptography library
+cryptography>=42.0.0
+
+# Rich terminal formatting
+rich>=13.7.0
+
+# CLI framework with auto-completion
+typer[all]>=0.12.0
+click>=8.1.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality (optional, for development)
+black>=23.0.0
+ruff>=0.1.0
+mypy>=1.5.0
+
+# Documentation (optional)
+mkdocs>=1.5.0
+mkdocs-material>=9.4.0
+
+# Performance profiling (optional)
+memory-profiler>=0.61.0
